@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MBG for (Nama)</title>
+<title>MBG for You</title>
 <meta name="claude:search" content="Permainan menyusun ompreng bertema bucin. Seret atau ketuk foto makanan ke baki stainless, lalu baca rayuan berbahasa Inggris dari tiap makanan.">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
 <style>
@@ -69,12 +69,17 @@ h1,h1 input,main>p.hint{text-shadow:none}
 #end button{margin:6px 4px 0;padding:8px 20px;border-radius:99px;background:#c2255c;color:#fff;border:2px solid #c2255c;font:600 1rem Fredoka,sans-serif}
 #end #again{background:none;color:#c2255c}
 @media(prefers-reduced-motion:reduce){#end>div{animation:none}}
+.rack{grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:8px;margin-top:18px;border-radius:18px}
+.food{padding:4px 2px;font-size:.7rem;line-height:1.3;border-radius:11px;white-space:nowrap;box-shadow:0 3px 0 #c9a9a0,0 6px 10px #0006}
+.food img{width:100%;border-radius:8px}
+#ghost img{width:58px;height:58px;object-fit:contain}
+main{padding-bottom:110px}
 </style>
 </head>
 <body>
 <main>
 <h1>MBG for (Nama)</h1>
-<p class="hint">tap your food, read @Ganggers's heart</p>
+<p class="hint">tap your food, read @Gaanggers's heart</p>
 <div id="say" aria-live="polite"></div>
 <div class="tray" id="tray"></div>
 <div class="rack" id="rack"></div>
